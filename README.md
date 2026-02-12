@@ -108,6 +108,8 @@ How Backups Work
 3. Backup is named using date and time
 4. Backup is uploaded to cloud storage via `rclone`
 5. Optional rotation removes older backups
+<img width="1101" height="789" alt="image" src="https://github.com/user-attachments/assets/e4d72dd6-ef4e-4bb9-bb33-de103ab6164c" />
+
 
 ---
 
