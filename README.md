@@ -67,7 +67,7 @@ Tech Stack
 
 Project Structure
 
-
+```
 server-automation/
 │
 ├── monitor_bot/
@@ -84,7 +84,7 @@ server-automation/
 │
 └── README.md
 
-
+```
 ---
 
 How the Python Monitoring Bot Works
