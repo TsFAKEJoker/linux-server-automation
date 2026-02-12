@@ -150,6 +150,8 @@ Disclaimer
 
 This project was built for **learning and demonstration purposes**.
 Security practices are applied thoughtfully but should be reviewed before production use.
+<img width="2540" height="1377" alt="image" src="https://github.com/user-attachments/assets/ab106b3d-245c-458b-af0c-0a6533efa35f" />
+
 
 ---
 
