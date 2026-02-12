@@ -4,7 +4,7 @@ A Discord bot configured using Python3 to automate server and website management
 # **Linux Server Automation – Monitoring & Backup (Python-Based)**
 
 A practical Linux server automation project built around a **Python monitoring bot** and automated backup workflows.
-This project focuses on visibility, alerting, and recovery for a self-hosted WordPress server — using Python where it made sense instead of pure Bash.
+This project focuses on visibility, alerting, and recovery for a self-hosted WordPress server using Python where it made sense instead of pure Bash.
 
 This reflects how I actually built and run the system.
 
@@ -22,8 +22,9 @@ What This Project Does
   * System uptime
   * Critical service status
 * Uses Python libraries to gather system metrics
-* Sends **real-time alerts to Discord** via Webhooks
-* Designed to be readable, extendable, and easy to debug
+* Designed to be readable, extendable and easy to debug
+<img width="1790" height="995" alt="image" src="https://github.com/user-attachments/assets/468a7260-7651-449a-91f9-acc3f230f61a" />
+
 
 The bot acts as an early warning system instead of waiting for the server to fail silently.
 
@@ -32,7 +33,6 @@ The bot acts as an early warning system instead of waiting for the server to fai
 💾 Automated WordPress Backups
 
 * Backs up WordPress files and database
-* Database dumps created using `mysqldump`
 * Site files archived and compressed
 * Backups are timestamped for easy identification
 * Uploads backups to cloud storage using **rclone**
